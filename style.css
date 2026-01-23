@@ -586,3 +586,38 @@ footer {
         text-align: center;
     }
 }
+
+.counter{
+    width: 1320px;
+    display: flex;
+    justify-content: space-between;
+    padding: 3rem 0;
+}
+.sec-4{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.counter div{
+    background-color: #f8f4f9;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.counter div h1{
+    color: #2e1a54;
+}
+.counter div p{
+    color:#333333;
+}
+@media (max-width:600px) {
+    .counter{
+        display: block;
+        padding: 22px;
+    }
+    .counter div{
+        align-self: self-start;
+        margin-bottom: 20px;
+    }
+}
