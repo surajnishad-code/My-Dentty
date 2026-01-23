@@ -381,7 +381,7 @@ body {
 #btn-4 {
     margin: 0 1.5rem 1.5rem;
     padding: 0.8rem;
-    background-color: var(--color-medium-purple);
+    background-color: #EEA727;
     color: white;
     border: none;
     border-radius: 10px;
@@ -422,8 +422,6 @@ footer {
 
 .foot-1 .logo img {
     height: 60px;
-    filter: brightness(0) invert(1);
-    /* Make logo white if possible, or keep original */
 }
 
 .socials ul {
@@ -435,8 +433,6 @@ footer {
 .socials ul li a img {
     width: 30px;
     height: 30px;
-    filter: invert(1);
-    /* Make black icons white */
     transition: transform 0.3s ease;
 }
 
@@ -486,7 +482,7 @@ footer {
     width: 60px;
     height: 60px;
     border-radius: 50%;
-    background-color: #25d366;
+    background-color: #ffffff;
     /* WhatsApp Green */
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
     display: flex;
@@ -498,8 +494,6 @@ footer {
 .whatsapp-float img {
     width: 35px;
     height: 35px;
-    filter: brightness(0) invert(1);
-    /* Make icon white */
 }
 
 .whatsapp-float:hover {
